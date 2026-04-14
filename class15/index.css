@@ -1,0 +1,65 @@
+body {
+  background-image: url(jazmin-manchester-fsNM8TZsaIw-unsplash.jpg);
+  background-size: 100%;
+}
+.container {
+  height: 400px;
+  width: 400px;
+  margin: auto;
+  margin-top: 80px;
+  background: rgba(0, 0, 0, 0.6);
+  /* border: none; */
+  border-radius: 10px;
+  position: relative;
+}
+h3 {
+  color: white;
+}
+.div2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.div3 {
+  height: 150px;
+  width: 150px;
+  border: 2px solid black;
+  border-radius: 50%;
+  background-image: url(jazmin-manchester-fsNM8TZsaIw-unsplash.jpg);
+  position: absolute;
+}
+h3 {
+  text-align: center;
+  margin-top: 110px;
+}
+#one {
+  height: 30px;
+  width: 350px;
+  padding: 5px;
+  margin-left: 25px;
+  margin: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  border-bottom: 2px solid whitesmoke;
+}
+.div4 {
+  margin-left: 13px;
+}
+button {
+  height: 40px;
+  width: 350px;
+  margin-left: 20px;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 1px 1px 1px white;
+}
+button:hover {
+  background-color: aqua;
+}
+.div4 p {
+  color: white;
+}
+.div4 a {
+  color: white;
+}

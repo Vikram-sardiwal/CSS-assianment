@@ -1,0 +1,50 @@
+.main {
+  /* height: 800px; */
+  width: 700px;
+  border: 3px solid black;
+  margin: auto;
+}
+.div1 {
+  height: 250px;
+  border: 1px solid black;
+}
+td {
+  height: 34px;
+  width: 40px;
+}
+.g {
+  background-color: green;
+}
+#r {
+  border-radius: 7px;
+}
+.div2 {
+  display: flex;
+}
+.r {
+  background-color: red;
+}
+.div3 {
+  /* height: 250px; */
+  border: 1px solid black;
+}
+.hw {
+  height: 40px;
+  width: 45px;
+}
+.div4 {
+  display: flex;
+}
+.div5 {
+  height: 150px;
+  width: 122px;
+}
+.b {
+  background-color: blue;
+}
+.div6 {
+  display: flex;
+}
+.y {
+  background-color: yellow;
+}

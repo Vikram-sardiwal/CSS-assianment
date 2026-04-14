@@ -1,0 +1,47 @@
+.A1{
+height:450px;
+width: 400px;
+background-color: pink;
+border: 2px solid bisque;
+margin: auto;
+margin-top: 100px;
+border-radius: 50% 50% 0 0 ;
+}
+.box1{
+    border: 3px solid crimson;
+    margin-top: 150px;
+    text-align: center;
+    height: 70px;
+    width: 70%;
+    margin-left: 50px;
+    color: whitesmoke;
+    border-style: dotted;
+    background-color: darkcyan;
+     box-shadow: 5px 5px 15px whitesmoke;
+    
+}
+.box2{
+    border: 3px solid crimson;
+    margin: 20px;
+    text-align: center;
+    height: 70px;
+    width: 70%;
+    margin-left: 50px;
+    color: whitesmoke;
+    background-color: deeppink;
+     box-shadow: 5px 5px 15px whitesmoke;
+     border-radius: 4px;
+    
+}
+.box3{
+    border: 3px solid crimson;
+    margin: 20px;
+    text-align: center;
+    height: 70px;
+    width: 70%;
+    margin-left: 50px;
+    color: whitesmoke;
+    border-style: dotted;
+    background-color: tomato;
+     box-shadow: 5px 5px 15px whitesmoke;
+}

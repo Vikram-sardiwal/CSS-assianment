@@ -1,0 +1,44 @@
+.div1 {
+  /* height: 200px; */
+  border: 3px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: crimson;
+  color: white;
+  border-radius: 30px;
+  border-bottom: lawngreen;
+  border-color: lightseagreen;
+}
+.container {
+  margin-top: 50px;
+  /* height: 500px; */
+  border: 3px solid black;
+  border-top: 15px solid black;
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  /* margin: 10px; */
+  padding: 30px;
+  gap: 50px;
+  justify-content: center;
+}
+
+.box {
+  height: 200px;
+  width: 200px;
+  border: 8px solid whitesmoke;
+  border-radius: 30px;
+  cursor: pointer;
+  outline: 3px solid crimson;
+  /* border-style: groove; */
+}
+.box img {
+  height: 200px;
+  width: 200px;
+  border-radius: 30px;
+  object-fit: cover;
+}
+.box :hover {
+  opacity: 0.5;
+  /* box-shadow: 5px 5px 5px solid black; */
+}

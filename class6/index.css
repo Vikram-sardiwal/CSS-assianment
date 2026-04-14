@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.top-links {
+    text-align: right;
+    padding: 20px;
+}
+
+.top-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.main {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.search-box {
+    width: 450px;
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #dcdcdc;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: 1px solid #dcdcdc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    border: 1px solid #aaa;
+}
+
+.advanced-container {
+    width: 600px;
+    margin: 50px auto;
+}
+
+.field {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.field input {
+    width: 300px;
+    padding: 5px;
+}
+
+.advanced-btn {
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}

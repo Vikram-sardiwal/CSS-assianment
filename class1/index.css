@@ -1,0 +1,41 @@
+body{
+    background-image: url(jade-stephens-T-FSAK4Bv9c-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    
+}
+.A1{
+    border: 2px solid pink;
+    background-color: cadetblue;
+    color:whitesmoke;
+    padding: 10px;
+    margin: 80px;
+}
+.A2{
+    border: 2px solid orchid;
+    background-color: brown;
+    color: whitesmoke;
+    padding: 30px;
+    margin: 80px;
+}
+.A3{
+    border: 2px solid orange;
+    border-style: dotted;
+    background-color: coral;
+    color: whitesmoke;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 80px;
+}
+.A4{
+    border: none;
+    border-radius: 20px 0 20px 0;
+    background-color: crimson;
+    padding: 30px;
+    margin: 80px;
+    box-shadow: 5px 10px 10px 10px wheat;
+    opacity: 0.5;
+    
+
+}

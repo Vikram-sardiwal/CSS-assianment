@@ -1,0 +1,50 @@
+.container {
+  /* height: 500px; */
+  background-color: #ddd;
+  border-radius: 15px;
+  
+}
+.main {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin: 5px 0;
+  padding: 3px;
+  /* justify-content: center; */
+  justify-content: flex-start; 
+  /* align-items: center; */
+}
+.key {
+  background-color: #4caf50;
+  height: 50px;
+  width: 60px;
+  border-radius: 10px;
+  border: none;
+  color: whitesmoke;
+  cursor: pointer;
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.key-backspace {
+  width: 120px;
+}
+.tab,
+.capslock {
+  width: 90px;
+}
+
+.enter,
+.shift {
+  width: 100px;
+}
+.all {
+  width: 80px;
+}
+.space {
+  width: 300px;
+}
+button:hover{
+  background-color: cadetblue;
+  opacity: 0.9;
+}

@@ -1,0 +1,62 @@
+body{
+    background-image: url(frank-mckenna-eXHeq48Z-Q4-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.div1 {
+  height: 350px;
+  width: 500px;
+  background-color: rgba(0, 0, 0, 0.6);
+  margin: auto;
+  margin-top: 100px;
+  border-radius: 10px;
+}
+.div2 font {
+  color: white;
+  font-size: x-large;
+  margin-top: 40px;
+}
+.div2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 10px;
+}
+.div3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+  padding: 5px;
+}
+#one {
+  width: 400px;
+  height: 30px;
+}
+.div4 {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  margin-left: 42px;
+}
+.div4 p {
+  color: white;
+  cursor: pointer;
+}
+.div5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    width: 400px;
+    height: 40px;
+    background-color: orange;
+    color: white;
+    font-size: x-large;
+}
+button:hover{
+    background-color: aqua;
+}
